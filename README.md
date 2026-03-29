@@ -2,6 +2,10 @@
 
 An MCP (Model Context Protocol) server that provides **comprehensive offline access** to the complete Garmin Connect IQ SDK 8.2.3 documentation ecosystem for AI assistants like Claude.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/ztuskes-garmin-documentation-mcp-server).
+
 ## Features
 
 🚀 **Fully Offline**: Works with local documentation - no internet required!  
